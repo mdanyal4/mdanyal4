@@ -1,6 +1,6 @@
 # Danyal Mohammad
 
-Computer Science student at the University of Maryland (B.S. '2027), with minors in Data Science and Human Development. I'm looking for new-grad software engineering roles starting in 2027.
+Computer Science student at the University of Maryland (B.S., 2027), with minors in Data Science and Human Development. I'm looking for new-grad software engineering roles starting in 2027.
 
 [Portfolio](https://www.danyal.website) · [LinkedIn](https://linkedin.com/in/mdanyal4) · [Email](mailto:danyalmohammad47@gmail.com)
 

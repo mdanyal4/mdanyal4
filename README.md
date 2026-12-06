@@ -19,13 +19,3 @@ A web app that helps UMD students find campus events with free food. It had 241 
 
 **[Looped](https://looped-frontend.onrender.com)** · Python, FastAPI, scikit-learn, JavaScript, D3.js
 A job-application dashboard that connects to Gmail through OAuth 2.0 and turns application emails into searchable records. A TF-IDF and logistic-regression model finds job-related emails and classifies each application stage, which replaced paid LLM API calls. D3.js charts, including a Sankey diagram, show how applications progress.
-
-## Experience
-
-**Software Engineer Intern**, Maryland Institute for Technology in the Humanities (Aug 2026 – present)
-Improving XML error diagnostics, tag matching and navigation in a TypeScript VS Code extension used by 20,000+ people.
-
-## Education
-
-University of Maryland, College Park. B.S. in Computer Science, expected May 2027.
-Coursework: Algorithms, Computer Systems, Programming Languages, Machine Learning, Natural Language Processing.

@@ -14,8 +14,8 @@ Computer Science student at the University of Maryland (B.S., 2027), with minors
 
 ## Projects
 
-**[ShellWeEat](https://shellweeat.site)** · Python, Flask, SQLite, HTML/CSS
+**[ShellWeEat](https://shellweeat.site)** · Python, Flask, SQLite, HTML/CSS<br>
 A web app that helps UMD students find campus events with free food. It had 241 unique visitors in its first week and averages 22 per day. An automated pipeline pulls and cleans event data every hour, and the app flags stale listings so results stay current.
 
-**[Looped](https://looped-frontend.onrender.com)** · Python, FastAPI, scikit-learn, JavaScript, D3.js
+**[Looped](https://looped-frontend.onrender.com)** · Python, FastAPI, scikit-learn, JavaScript, D3.js<br>
 A job-application dashboard that connects to Gmail through OAuth 2.0 and turns application emails into searchable records. A TF-IDF and logistic-regression model finds job-related emails and classifies each application stage, which replaced paid LLM API calls. D3.js charts, including a Sankey diagram, show how applications progress.
